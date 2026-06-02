@@ -1,5 +1,8 @@
 # StellarLend - On-Chain Lending & Borrowing Protocol
 
+**Deployed Contract ID (Testnet)**: `CCQS2X4X4UF7FHCD54NP6FGA365IJ6R77YQCWFZUI2UZDQ3CJDOSG6O2`
+**Explorer Link**: [https://stellar.expert/explorer/testnet/contract/CCQS2X4X4UF7FHCD54NP6FGA365IJ6R77YQCWFZUI2UZDQ3CJDOSG6O2](https://stellar.expert/explorer/testnet/contract/CCQS2X4X4UF7FHCD54NP6FGA365IJ6R77YQCWFZUI2UZDQ3CJDOSG6O2)
+
 StellarLend is a decentralized, single-collateral lending protocol built on the Stellar Soroban network. Users can deposit native XLM as collateral to instantly borrow synthetic Stable (STBL) tokens at a fixed 150% collateral ratio. The protocol ensures solvency by allowing liquidators to pay off undercollateralized positions in exchange for the borrower's collateral, creating a healthy ecosystem for liquidity providers and borrowers alike.
 
 ## Tech Stack
